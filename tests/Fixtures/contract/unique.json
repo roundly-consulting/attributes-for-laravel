@@ -1,0 +1,228 @@
+{
+    "app_key": "base64:AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8=",
+    "scope_keys": {
+        "int": "0:1:5",
+        "string": "0:4:acme",
+        "model": "4:team1:3"
+    },
+    "cases": [
+        {
+            "name": "sku",
+            "unique": "owner",
+            "encrypted": false,
+            "owner_type": "product",
+            "plain": "ABC-1",
+            "scope_key": null,
+            "hash": "0019c808479d35c2744ca2247550809b4e7f542931ec5f45d016832797c60758"
+        },
+        {
+            "name": "sku",
+            "unique": "owner",
+            "encrypted": false,
+            "owner_type": "product",
+            "plain": "",
+            "scope_key": null,
+            "hash": "55c5e0e1edb278b3a08af64ab8162dedd8fe822ff3d8aa560d2491658e373ee2"
+        },
+        {
+            "name": "sku",
+            "unique": "owner",
+            "encrypted": false,
+            "owner_type": "product",
+            "plain": "ü:1:",
+            "scope_key": null,
+            "hash": "642b769523c45e2518aeee41f1918348c1be0907cf75328e830f214203d733a5"
+        },
+        {
+            "name": "sku",
+            "unique": "owner",
+            "encrypted": true,
+            "owner_type": "product",
+            "plain": "ABC-1",
+            "scope_key": null,
+            "hash": "06bbf0eb5439fd4786fe7de736345777f186056025f29b26580b9b826bf0bcd4"
+        },
+        {
+            "name": "sku",
+            "unique": "owner",
+            "encrypted": true,
+            "owner_type": "product",
+            "plain": "",
+            "scope_key": null,
+            "hash": "872026656c94a7280c495b276befa1daeeeaca99c2527a160e3fd041d31ebb4f"
+        },
+        {
+            "name": "sku",
+            "unique": "owner",
+            "encrypted": true,
+            "owner_type": "product",
+            "plain": "ü:1:",
+            "scope_key": null,
+            "hash": "7387ef18eda88c31405d3a5e65e1dd2dc673abe25c9fc4465e138b8b9f7f60de"
+        },
+        {
+            "name": "sku",
+            "unique": "global",
+            "encrypted": false,
+            "owner_type": "product",
+            "plain": "ABC-1",
+            "scope_key": null,
+            "hash": "d92500be015c5ba6e614e43b7cc5588652c154d0112b1c9bcadf793deaf33676"
+        },
+        {
+            "name": "sku",
+            "unique": "global",
+            "encrypted": false,
+            "owner_type": "product",
+            "plain": "",
+            "scope_key": null,
+            "hash": "e2f9ba6b2364c154466434708e7c12611a255f42daffac1463d9bc04094cc682"
+        },
+        {
+            "name": "sku",
+            "unique": "global",
+            "encrypted": false,
+            "owner_type": "product",
+            "plain": "ü:1:",
+            "scope_key": null,
+            "hash": "52f421bbdfa341cc7457d21ad5213d90ec2d4c3cf37d21c9716ba1134d149f38"
+        },
+        {
+            "name": "sku",
+            "unique": "global",
+            "encrypted": true,
+            "owner_type": "product",
+            "plain": "ABC-1",
+            "scope_key": null,
+            "hash": "d7a7ad5857ccbe0a58a52278247dd224a07a8b23e1c5a891ad69866bd526c83b"
+        },
+        {
+            "name": "sku",
+            "unique": "global",
+            "encrypted": true,
+            "owner_type": "product",
+            "plain": "",
+            "scope_key": null,
+            "hash": "a7ba743153239f76766eb2a3e29a000bbf75332ec144a09857f1cc9e5ffdf157"
+        },
+        {
+            "name": "sku",
+            "unique": "global",
+            "encrypted": true,
+            "owner_type": "product",
+            "plain": "ü:1:",
+            "scope_key": null,
+            "hash": "6a50db97cb4decb50f73d6f2afbeaeab2d6be9fcde6ed9a69c5f8c7047a242d2"
+        },
+        {
+            "name": "sku",
+            "unique": "scope",
+            "encrypted": false,
+            "owner_type": "product",
+            "plain": "ABC-1",
+            "scope_key": "4:team1:3",
+            "hash": "6dc26063a1b919d2480b6dd4bf841bfd36237219dfdf3cdc115f261dc5a68d93"
+        },
+        {
+            "name": "sku",
+            "unique": "scope",
+            "encrypted": false,
+            "owner_type": "product",
+            "plain": "",
+            "scope_key": "4:team1:3",
+            "hash": "75abbcbc3e110cc2e974b66fcdd2876a117f50b3bd4585585f73051dbc98e655"
+        },
+        {
+            "name": "sku",
+            "unique": "scope",
+            "encrypted": false,
+            "owner_type": "product",
+            "plain": "ü:1:",
+            "scope_key": "4:team1:3",
+            "hash": "a83bd9ce117625ccd6061959066f491cd0a3a5f19092b4cd1d7b3a3286d34a44"
+        },
+        {
+            "name": "sku",
+            "unique": "scope",
+            "encrypted": true,
+            "owner_type": "product",
+            "plain": "ABC-1",
+            "scope_key": "4:team1:3",
+            "hash": "3c2e24fafe5b04a77c01cbdb9a956c84f0a2eee98f4e98daf5c558ebeca9375b"
+        },
+        {
+            "name": "sku",
+            "unique": "scope",
+            "encrypted": true,
+            "owner_type": "product",
+            "plain": "",
+            "scope_key": "4:team1:3",
+            "hash": "0589ea4471044126ebf84a09ee01c6b2c0de7c7e9f835e55555fd513cabf19af"
+        },
+        {
+            "name": "sku",
+            "unique": "scope",
+            "encrypted": true,
+            "owner_type": "product",
+            "plain": "ü:1:",
+            "scope_key": "4:team1:3",
+            "hash": "ee158fe50f727c1ec83bed0b401c7350b4a2213f8594868f9ed6fc95553518b3"
+        },
+        {
+            "name": "sku",
+            "unique": "none",
+            "encrypted": false,
+            "owner_type": "product",
+            "plain": "ABC-1",
+            "scope_key": null,
+            "hash": null
+        },
+        {
+            "name": "sku",
+            "unique": "none",
+            "encrypted": false,
+            "owner_type": "product",
+            "plain": "",
+            "scope_key": null,
+            "hash": null
+        },
+        {
+            "name": "sku",
+            "unique": "none",
+            "encrypted": false,
+            "owner_type": "product",
+            "plain": "ü:1:",
+            "scope_key": null,
+            "hash": null
+        },
+        {
+            "name": "sku",
+            "unique": "none",
+            "encrypted": true,
+            "owner_type": "product",
+            "plain": "ABC-1",
+            "scope_key": null,
+            "hash": null
+        },
+        {
+            "name": "sku",
+            "unique": "none",
+            "encrypted": true,
+            "owner_type": "product",
+            "plain": "",
+            "scope_key": null,
+            "hash": null
+        },
+        {
+            "name": "sku",
+            "unique": "none",
+            "encrypted": true,
+            "owner_type": "product",
+            "plain": "ü:1:",
+            "scope_key": null,
+            "hash": null
+        }
+    ],
+    "null_value": null,
+    "scope_without_key": null
+}

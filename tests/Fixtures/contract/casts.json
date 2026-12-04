@@ -1,0 +1,1880 @@
+{
+    "writes": [
+        {
+            "input": {
+                "kind": "null",
+                "value": null
+            },
+            "inferred": "string",
+            "stored": []
+        },
+        {
+            "input": {
+                "kind": "bool",
+                "value": true
+            },
+            "inferred": "boolean",
+            "stored": {
+                "string": {
+                    "ok": "1"
+                },
+                "integer": {
+                    "ok": "1"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "bool",
+                "value": false
+            },
+            "inferred": "boolean",
+            "stored": {
+                "string": {
+                    "ok": "0"
+                },
+                "integer": {
+                    "ok": "0"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "0"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "int",
+                "value": 0
+            },
+            "inferred": "integer",
+            "stored": {
+                "string": {
+                    "ok": "0"
+                },
+                "integer": {
+                    "ok": "0"
+                },
+                "float": {
+                    "ok": "0"
+                },
+                "boolean": {
+                    "ok": "0"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "int",
+                "value": 5
+            },
+            "inferred": "integer",
+            "stored": {
+                "string": {
+                    "ok": "5"
+                },
+                "integer": {
+                    "ok": "5"
+                },
+                "float": {
+                    "ok": "5"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "int",
+                "value": -5
+            },
+            "inferred": "integer",
+            "stored": {
+                "string": {
+                    "ok": "-5"
+                },
+                "integer": {
+                    "ok": "-5"
+                },
+                "float": {
+                    "ok": "-5"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "int",
+                "value": 42
+            },
+            "inferred": "integer",
+            "stored": {
+                "string": {
+                    "ok": "42"
+                },
+                "integer": {
+                    "ok": "42"
+                },
+                "float": {
+                    "ok": "42"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "int",
+                "value": 9223372036854775807
+            },
+            "inferred": "integer",
+            "stored": {
+                "string": {
+                    "ok": "9223372036854775807"
+                },
+                "integer": {
+                    "ok": "9223372036854775807"
+                },
+                "float": {
+                    "ok": "9.223372036854776E+18"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "float",
+                "value": 5.0
+            },
+            "inferred": "float",
+            "stored": {
+                "string": {
+                    "ok": "5"
+                },
+                "integer": {
+                    "ok": "5"
+                },
+                "float": {
+                    "ok": "5"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "float",
+                "value": 5.5
+            },
+            "inferred": "float",
+            "stored": {
+                "string": {
+                    "ok": "5.5"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "ok": "5.5"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "float",
+                "value": -0.5
+            },
+            "inferred": "float",
+            "stored": {
+                "string": {
+                    "ok": "-0.5"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "ok": "-0.5"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "float",
+                "value": 0.1
+            },
+            "inferred": "float",
+            "stored": {
+                "string": {
+                    "ok": "0.1"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "ok": "0.1"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "float",
+                "value": 0.30000000000000004
+            },
+            "inferred": "float",
+            "stored": {
+                "string": {
+                    "ok": "0.3"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "ok": "0.30000000000000004"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "float",
+                "value": 1.0e+25
+            },
+            "inferred": "float",
+            "stored": {
+                "string": {
+                    "ok": "1.0E+25"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "ok": "1.0E+25"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "float",
+                "value": 1.0e-7
+            },
+            "inferred": "float",
+            "stored": {
+                "string": {
+                    "ok": "1.0E-7"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "ok": "1.0E-7"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "float",
+                "value": 0.3333333333333333
+            },
+            "inferred": "float",
+            "stored": {
+                "string": {
+                    "ok": "0.33333333333333"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "ok": "0.3333333333333333"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "float",
+                "value": 123456789.12345678
+            },
+            "inferred": "float",
+            "stored": {
+                "string": {
+                    "ok": "123456789.12346"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "ok": "123456789.12345678"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "float",
+                "value": 0.0001
+            },
+            "inferred": "float",
+            "stored": {
+                "string": {
+                    "ok": "0.0001"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "ok": "0.0001"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "float",
+                "value": 100000000000000.0
+            },
+            "inferred": "float",
+            "stored": {
+                "string": {
+                    "ok": "1.0E+14"
+                },
+                "integer": {
+                    "ok": "100000000000000"
+                },
+                "float": {
+                    "ok": "100000000000000"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "float",
+                "value": 1000000000000000.0
+            },
+            "inferred": "float",
+            "stored": {
+                "string": {
+                    "ok": "1.0E+15"
+                },
+                "integer": {
+                    "ok": "1000000000000000"
+                },
+                "float": {
+                    "ok": "1.0E+15"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": ""
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": ""
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "0"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": " "
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": " "
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "0"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "5"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "5"
+                },
+                "integer": {
+                    "ok": "5"
+                },
+                "float": {
+                    "ok": "5"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": " 5 "
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": " 5 "
+                },
+                "integer": {
+                    "ok": "5"
+                },
+                "float": {
+                    "ok": "5"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "ok": "1970-01-01T00:00:05+00:00"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "+5"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "+5"
+                },
+                "integer": {
+                    "ok": "5"
+                },
+                "float": {
+                    "ok": "5"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "ok": "1970-01-01T00:00:05+00:00"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "-5"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "-5"
+                },
+                "integer": {
+                    "ok": "-5"
+                },
+                "float": {
+                    "ok": "-5"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "ok": "1969-12-31T23:59:55+00:00"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "-0"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "-0"
+                },
+                "integer": {
+                    "ok": "0"
+                },
+                "float": {
+                    "ok": "-0"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "ok": "1970-01-01T00:00:00+00:00"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "05"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "05"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "ok": "5"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "5.0"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "5.0"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "ok": "5"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "ok": "1970-01-01T00:00:05+00:00"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "5.5"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "5.5"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "ok": "5.5"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "ok": "1970-01-01T00:00:05+00:00"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "1e3"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "1e3"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "ok": "1000"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "ok": "1970-01-01T00:00:04+00:00"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": ".5"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": ".5"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "ok": "0.5"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "ok": "1970-01-01T00:00:00+00:00"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "abc"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "abc"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "12abc"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "12abc"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "true"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "true"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "false"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "false"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "0"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "on"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "on"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "off"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "off"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "0"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "yes"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "yes"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "no"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "no"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "0"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "1"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "1"
+                },
+                "integer": {
+                    "ok": "1"
+                },
+                "float": {
+                    "ok": "1"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "0"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "0"
+                },
+                "integer": {
+                    "ok": "0"
+                },
+                "float": {
+                    "ok": "0"
+                },
+                "boolean": {
+                    "ok": "0"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "TRUE"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "TRUE"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "2026-03-04"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "2026-03-04"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "ok": "2026-03-04T00:00:00+00:00"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "2026-03-04 05:06:07"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "2026-03-04 05:06:07"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "ok": "2026-03-04T05:06:07+00:00"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "2026-03-04T05:06:07+02:00"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "2026-03-04T05:06:07+02:00"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "ok": "2026-03-04T03:06:07+00:00"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "2026-03-04T05:06:07Z"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "2026-03-04T05:06:07Z"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "ok": "2026-03-04T05:06:07+00:00"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "2026-03-04T05:06:07.250Z"
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "2026-03-04T05:06:07.250Z"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "ok": "2026-03-04T05:06:07+00:00"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "string",
+                "value": "héllo / \"wörld\""
+            },
+            "inferred": "string",
+            "stored": {
+                "string": {
+                    "ok": "héllo / \"wörld\""
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "array",
+                "value": []
+            },
+            "inferred": "array",
+            "stored": {
+                "string": {
+                    "error": "Attribute [string] has an invalid value: cannot store an array as a string"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "0"
+                },
+                "array": {
+                    "ok": "[]"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "array",
+                "value": [
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "inferred": "array",
+            "stored": {
+                "string": {
+                    "error": "Attribute [string] has an invalid value: cannot store an array as a string"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "ok": "[1,2,3]"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "array",
+                "value": {
+                    "a": 1,
+                    "b": [
+                        true,
+                        null
+                    ]
+                }
+            },
+            "inferred": "array",
+            "stored": {
+                "string": {
+                    "error": "Attribute [string] has an invalid value: cannot store an array as a string"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "ok": "{\"a\":1,\"b\":[true,null]}"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "array",
+                "value": [
+                    2.0,
+                    1.5
+                ]
+            },
+            "inferred": "array",
+            "stored": {
+                "string": {
+                    "error": "Attribute [string] has an invalid value: cannot store an array as a string"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "ok": "[2.0,1.5]"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "array",
+                "value": {
+                    "x": "a/b",
+                    "ü": "ñ"
+                }
+            },
+            "inferred": "array",
+            "stored": {
+                "string": {
+                    "error": "Attribute [string] has an invalid value: cannot store an array as a string"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "ok": "{\"x\":\"a\\/b\",\"\\u00fc\":\"\\u00f1\"}"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "array",
+                "value": [
+                    "a",
+                    "b"
+                ]
+            },
+            "inferred": "array",
+            "stored": {
+                "string": {
+                    "error": "Attribute [string] has an invalid value: cannot store an array as a string"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "ok": "[\"a\",\"b\"]"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "array",
+                "value": {
+                    "1": "a"
+                }
+            },
+            "inferred": "array",
+            "stored": {
+                "string": {
+                    "error": "Attribute [string] has an invalid value: cannot store an array as a string"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "ok": "{\"1\":\"a\"}"
+                },
+                "datetime": {
+                    "error": "Attribute [datetime] has an invalid value: expected a date value"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "datetime",
+                "value": "2026-03-04T05:06:07+00:00"
+            },
+            "inferred": "datetime",
+            "stored": {
+                "string": {
+                    "ok": "2026-03-04T05:06:07+00:00"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "ok": "2026-03-04T05:06:07+00:00"
+                }
+            }
+        },
+        {
+            "input": {
+                "kind": "datetime",
+                "value": "2026-03-04T04:06:07+00:00"
+            },
+            "inferred": "datetime",
+            "stored": {
+                "string": {
+                    "ok": "2026-03-04T05:06:07+01:00"
+                },
+                "integer": {
+                    "error": "Attribute [integer] has an invalid value: expected an integer value"
+                },
+                "float": {
+                    "error": "Attribute [float] has an invalid value: expected a finite numeric value"
+                },
+                "boolean": {
+                    "ok": "1"
+                },
+                "array": {
+                    "error": "Attribute [array] has an invalid value: expected an array value"
+                },
+                "datetime": {
+                    "ok": "2026-03-04T04:06:07+00:00"
+                }
+            }
+        }
+    ],
+    "reads": [
+        {
+            "type": "string",
+            "stored": "",
+            "read": {
+                "kind": "string",
+                "value": ""
+            }
+        },
+        {
+            "type": "string",
+            "stored": "abc",
+            "read": {
+                "kind": "string",
+                "value": "abc"
+            }
+        },
+        {
+            "type": "string",
+            "stored": "5",
+            "read": {
+                "kind": "string",
+                "value": "5"
+            }
+        },
+        {
+            "type": "string",
+            "stored": "héllo",
+            "read": {
+                "kind": "string",
+                "value": "héllo"
+            }
+        },
+        {
+            "type": "integer",
+            "stored": "5",
+            "read": {
+                "kind": "int",
+                "value": 5
+            }
+        },
+        {
+            "type": "integer",
+            "stored": "-5",
+            "read": {
+                "kind": "int",
+                "value": -5
+            }
+        },
+        {
+            "type": "integer",
+            "stored": "0",
+            "read": {
+                "kind": "int",
+                "value": 0
+            }
+        },
+        {
+            "type": "integer",
+            "stored": "12abc",
+            "read": {
+                "kind": "int",
+                "value": 12
+            }
+        },
+        {
+            "type": "integer",
+            "stored": "abc",
+            "read": {
+                "kind": "int",
+                "value": 0
+            }
+        },
+        {
+            "type": "integer",
+            "stored": " 7",
+            "read": {
+                "kind": "int",
+                "value": 7
+            }
+        },
+        {
+            "type": "integer",
+            "stored": "1e3",
+            "read": {
+                "kind": "int",
+                "value": 1000
+            }
+        },
+        {
+            "type": "integer",
+            "stored": "9223372036854775807",
+            "read": {
+                "kind": "int",
+                "value": 9223372036854775807
+            }
+        },
+        {
+            "type": "float",
+            "stored": "5.5",
+            "read": {
+                "kind": "float",
+                "value": 5.5
+            }
+        },
+        {
+            "type": "float",
+            "stored": "5",
+            "read": {
+                "kind": "float",
+                "value": 5.0
+            }
+        },
+        {
+            "type": "float",
+            "stored": "-0.5",
+            "read": {
+                "kind": "float",
+                "value": -0.5
+            }
+        },
+        {
+            "type": "float",
+            "stored": "1.0E+25",
+            "read": {
+                "kind": "float",
+                "value": 1.0e+25
+            }
+        },
+        {
+            "type": "float",
+            "stored": "0.30000000000000004",
+            "read": {
+                "kind": "float",
+                "value": 0.30000000000000004
+            }
+        },
+        {
+            "type": "float",
+            "stored": "abc",
+            "read": {
+                "kind": "float",
+                "value": 0.0
+            }
+        },
+        {
+            "type": "float",
+            "stored": "2.5x",
+            "read": {
+                "kind": "float",
+                "value": 2.5
+            }
+        },
+        {
+            "type": "boolean",
+            "stored": "1",
+            "read": {
+                "kind": "bool",
+                "value": true
+            }
+        },
+        {
+            "type": "boolean",
+            "stored": "0",
+            "read": {
+                "kind": "bool",
+                "value": false
+            }
+        },
+        {
+            "type": "boolean",
+            "stored": "true",
+            "read": {
+                "kind": "bool",
+                "value": false
+            }
+        },
+        {
+            "type": "boolean",
+            "stored": "",
+            "read": {
+                "kind": "bool",
+                "value": false
+            }
+        },
+        {
+            "type": "boolean",
+            "stored": "yes",
+            "read": {
+                "kind": "bool",
+                "value": false
+            }
+        },
+        {
+            "type": "array",
+            "stored": "[1,2,3]",
+            "read": {
+                "kind": "array",
+                "value": [
+                    1,
+                    2,
+                    3
+                ]
+            }
+        },
+        {
+            "type": "array",
+            "stored": "{\"a\":1,\"b\":[true,null]}",
+            "read": {
+                "kind": "array",
+                "value": {
+                    "a": 1,
+                    "b": [
+                        true,
+                        null
+                    ]
+                }
+            }
+        },
+        {
+            "type": "array",
+            "stored": "[]",
+            "read": {
+                "kind": "array",
+                "value": []
+            }
+        },
+        {
+            "type": "array",
+            "stored": "{}",
+            "read": {
+                "kind": "array",
+                "value": []
+            }
+        },
+        {
+            "type": "array",
+            "stored": "{\"0\":\"a\",\"1\":\"b\"}",
+            "read": {
+                "kind": "array",
+                "value": [
+                    "a",
+                    "b"
+                ]
+            }
+        },
+        {
+            "type": "array",
+            "stored": "\"text\"",
+            "read": {
+                "kind": "array",
+                "value": []
+            }
+        },
+        {
+            "type": "array",
+            "stored": "not json",
+            "read": {
+                "kind": "array",
+                "value": []
+            }
+        },
+        {
+            "type": "array",
+            "stored": "[2.0,1.5]",
+            "read": {
+                "kind": "array",
+                "value": [
+                    2.0,
+                    1.5
+                ]
+            }
+        },
+        {
+            "type": "array",
+            "stored": "{\"x\":\"a\\/b\"}",
+            "read": {
+                "kind": "array",
+                "value": {
+                    "x": "a/b"
+                }
+            }
+        },
+        {
+            "type": "datetime",
+            "stored": "2026-03-04T05:06:07+00:00",
+            "read": {
+                "kind": "datetime",
+                "value": "2026-03-04T05:06:07+00:00"
+            }
+        },
+        {
+            "type": "datetime",
+            "stored": "2026-03-04T05:06:07+02:00",
+            "read": {
+                "kind": "datetime",
+                "value": "2026-03-04T03:06:07+00:00"
+            }
+        },
+        {
+            "type": "datetime",
+            "stored": "2026-03-04",
+            "read": {
+                "kind": "datetime",
+                "value": "2026-03-04T00:00:00+00:00"
+            }
+        }
+    ]
+}

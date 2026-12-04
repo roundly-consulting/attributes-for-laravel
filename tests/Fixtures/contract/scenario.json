@@ -1,0 +1,376 @@
+{
+    "rows": [
+        {
+            "owner_type": "product",
+            "owner": 1,
+            "name": "color",
+            "value": null,
+            "value_type": "string",
+            "is_encrypted": false,
+            "unique_hash": null,
+            "meta": {
+                "hex": "#f00"
+            },
+            "trashed": false
+        },
+        {
+            "owner_type": "product",
+            "owner": 1,
+            "name": "flag",
+            "value": "1",
+            "value_type": "boolean",
+            "is_encrypted": false,
+            "unique_hash": null,
+            "meta": null,
+            "trashed": true
+        },
+        {
+            "owner_type": "product",
+            "owner": 1,
+            "name": "launched",
+            "value": "2026-03-04T03:06:07+00:00",
+            "value_type": "datetime",
+            "is_encrypted": false,
+            "unique_hash": null,
+            "meta": null,
+            "trashed": false
+        },
+        {
+            "owner_type": "product",
+            "owner": 1,
+            "name": "price",
+            "value": "9.9",
+            "value_type": "float",
+            "is_encrypted": false,
+            "unique_hash": null,
+            "meta": null,
+            "trashed": false
+        },
+        {
+            "owner_type": "product",
+            "owner": 1,
+            "name": "rating",
+            "value": "5",
+            "value_type": "integer",
+            "is_encrypted": false,
+            "unique_hash": null,
+            "meta": {
+                "source": "import"
+            },
+            "trashed": false
+        },
+        {
+            "owner_type": "product",
+            "owner": 1,
+            "name": "sku",
+            "value": "ABC-1",
+            "value_type": "string",
+            "is_encrypted": false,
+            "unique_hash": "d92500be015c5ba6e614e43b7cc5588652c154d0112b1c9bcadf793deaf33676",
+            "meta": null,
+            "trashed": false
+        },
+        {
+            "owner_type": "product",
+            "owner": 1,
+            "name": "tags",
+            "value": "[\"a\",\"b\"]",
+            "value_type": "array",
+            "is_encrypted": false,
+            "unique_hash": null,
+            "meta": null,
+            "trashed": false
+        },
+        {
+            "owner_type": "product",
+            "owner": 1,
+            "name": "token",
+            "value": "<ciphertext>",
+            "value_type": "string",
+            "is_encrypted": true,
+            "unique_hash": null,
+            "meta": null,
+            "trashed": false
+        },
+        {
+            "owner_type": "product",
+            "owner": 2,
+            "name": "price",
+            "value": "2",
+            "value_type": "float",
+            "is_encrypted": false,
+            "unique_hash": null,
+            "meta": null,
+            "trashed": false
+        },
+        {
+            "owner_type": "product",
+            "owner": 2,
+            "name": "sku",
+            "value": "ABC-2",
+            "value_type": "string",
+            "is_encrypted": false,
+            "unique_hash": null,
+            "meta": null,
+            "trashed": true
+        }
+    ],
+    "revisions": [
+        {
+            "owner": 1,
+            "id": 1,
+            "name": "rating",
+            "type": "attached",
+            "old_value": null,
+            "new_value": "4",
+            "old_value_type": null,
+            "new_value_type": "integer",
+            "old_meta": null,
+            "new_meta": {
+                "source": "import"
+            },
+            "actor": {
+                "id": 1,
+                "type": "User"
+            },
+            "created_at": "2026-10-01T12:00:00.000000Z"
+        },
+        {
+            "owner": 1,
+            "id": 2,
+            "name": "rating",
+            "type": "updated",
+            "old_value": "4",
+            "new_value": "5",
+            "old_value_type": "integer",
+            "new_value_type": "integer",
+            "old_meta": {
+                "source": "import"
+            },
+            "new_meta": {
+                "source": "import"
+            },
+            "actor": null,
+            "created_at": "2026-10-01T12:00:00.000000Z"
+        },
+        {
+            "owner": 1,
+            "id": 3,
+            "name": "price",
+            "type": "attached",
+            "old_value": null,
+            "new_value": "9.9",
+            "old_value_type": null,
+            "new_value_type": "float",
+            "old_meta": null,
+            "new_meta": null,
+            "actor": null,
+            "created_at": "2026-10-01T12:00:00.000000Z"
+        },
+        {
+            "owner": 1,
+            "id": 4,
+            "name": "sku",
+            "type": "attached",
+            "old_value": null,
+            "new_value": "ABC-1",
+            "old_value_type": null,
+            "new_value_type": "string",
+            "old_meta": null,
+            "new_meta": null,
+            "actor": null,
+            "created_at": "2026-10-01T12:00:00.000000Z"
+        },
+        {
+            "owner": 1,
+            "id": 5,
+            "name": "token",
+            "type": "attached",
+            "old_value": null,
+            "new_value": "<ciphertext>",
+            "old_value_type": null,
+            "new_value_type": "string",
+            "old_meta": null,
+            "new_meta": null,
+            "actor": null,
+            "created_at": "2026-10-01T12:00:00.000000Z"
+        },
+        {
+            "owner": 1,
+            "id": 6,
+            "name": "launched",
+            "type": "attached",
+            "old_value": null,
+            "new_value": "2026-03-04T03:06:07+00:00",
+            "old_value_type": null,
+            "new_value_type": "datetime",
+            "old_meta": null,
+            "new_meta": null,
+            "actor": null,
+            "created_at": "2026-10-01T12:00:00.000000Z"
+        },
+        {
+            "owner": 1,
+            "id": 7,
+            "name": "color",
+            "type": "attached",
+            "old_value": null,
+            "new_value": null,
+            "old_value_type": null,
+            "new_value_type": "string",
+            "old_meta": null,
+            "new_meta": {
+                "hex": "#f00"
+            },
+            "actor": null,
+            "created_at": "2026-10-01T12:00:00.000000Z"
+        },
+        {
+            "owner": 1,
+            "id": 8,
+            "name": "tags",
+            "type": "attached",
+            "old_value": null,
+            "new_value": "[\"a\",\"b\"]",
+            "old_value_type": null,
+            "new_value_type": "array",
+            "old_meta": null,
+            "new_meta": null,
+            "actor": null,
+            "created_at": "2026-10-01T12:00:00.000000Z"
+        },
+        {
+            "owner": 1,
+            "id": 9,
+            "name": "flag",
+            "type": "attached",
+            "old_value": null,
+            "new_value": "1",
+            "old_value_type": null,
+            "new_value_type": "boolean",
+            "old_meta": null,
+            "new_meta": null,
+            "actor": null,
+            "created_at": "2026-10-01T12:00:00.000000Z"
+        },
+        {
+            "owner": 1,
+            "id": 10,
+            "name": "flag",
+            "type": "detached",
+            "old_value": "1",
+            "new_value": null,
+            "old_value_type": "boolean",
+            "new_value_type": null,
+            "old_meta": null,
+            "new_meta": null,
+            "actor": null,
+            "created_at": "2026-10-01T12:00:00.000000Z"
+        },
+        {
+            "owner": 2,
+            "id": 11,
+            "name": "sku",
+            "type": "attached",
+            "old_value": null,
+            "new_value": "ABC-2",
+            "old_value_type": null,
+            "new_value_type": "string",
+            "old_meta": null,
+            "new_meta": null,
+            "actor": null,
+            "created_at": "2026-10-01T12:00:00.000000Z"
+        },
+        {
+            "owner": 2,
+            "id": 12,
+            "name": "price",
+            "type": "attached",
+            "old_value": null,
+            "new_value": "1",
+            "old_value_type": null,
+            "new_value_type": "float",
+            "old_meta": null,
+            "new_meta": null,
+            "actor": null,
+            "created_at": "2026-10-01T12:00:00.000000Z"
+        },
+        {
+            "owner": 2,
+            "id": 13,
+            "name": "sku",
+            "type": "detached",
+            "old_value": "ABC-2",
+            "new_value": null,
+            "old_value_type": "string",
+            "new_value_type": null,
+            "old_meta": null,
+            "new_meta": null,
+            "actor": null,
+            "created_at": "2026-10-01T12:00:00.000000Z"
+        },
+        {
+            "owner": 2,
+            "id": 14,
+            "name": "price",
+            "type": "updated",
+            "old_value": "1",
+            "new_value": "2",
+            "old_value_type": "float",
+            "new_value_type": "float",
+            "old_meta": null,
+            "new_meta": null,
+            "actor": null,
+            "created_at": "2026-10-01T12:00:00.000000Z"
+        }
+    ],
+    "reads": {
+        "rating": {
+            "kind": "int",
+            "value": 5
+        },
+        "price": {
+            "kind": "float",
+            "value": 9.9
+        },
+        "sku": {
+            "kind": "string",
+            "value": "ABC-1"
+        },
+        "token": {
+            "kind": "string",
+            "value": "sk_live_secret"
+        },
+        "launched": {
+            "kind": "datetime",
+            "value": "2026-03-04T03:06:07+00:00"
+        },
+        "retries": {
+            "kind": "int",
+            "value": 3
+        },
+        "color": {
+            "kind": "null",
+            "value": null
+        },
+        "tags": {
+            "kind": "array",
+            "value": [
+                "a",
+                "b"
+            ]
+        },
+        "flag": {
+            "kind": "null",
+            "value": null
+        }
+    },
+    "errors": {
+        "unknown": "Attribute [nope] is not registered.",
+        "duplicate": "Attribute [sku] must be unique (global); the given value already exists.",
+        "invalid_type": "Attribute [rating] failed validation: The rating field must be an integer.",
+        "invalid_rule": "Attribute [rating] failed validation: The rating field must not be greater than 5.",
+        "missing_required": "Required attribute [required_note] is missing.",
+        "invalid_cast": "Attribute [launched] failed validation: The launched field must be a valid date."
+    }
+}

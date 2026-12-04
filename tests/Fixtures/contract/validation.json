@@ -1,0 +1,399 @@
+{
+    "single": [
+        {
+            "type": "integer",
+            "rules": [],
+            "value": {
+                "kind": "string",
+                "value": "abc"
+            },
+            "message": "Attribute [rating_value] failed validation: The rating_value field must be an integer.",
+            "messages": [
+                "rating_value: The rating_value field must be an integer."
+            ]
+        },
+        {
+            "type": "integer",
+            "rules": [],
+            "value": {
+                "kind": "float",
+                "value": 5.5
+            },
+            "message": "Attribute [rating_value] failed validation: The rating_value field must be an integer.",
+            "messages": [
+                "rating_value: The rating_value field must be an integer."
+            ]
+        },
+        {
+            "type": "integer",
+            "rules": [],
+            "value": {
+                "kind": "string",
+                "value": "5"
+            },
+            "valid": true
+        },
+        {
+            "type": "integer",
+            "rules": [
+                "min:1",
+                "max:5"
+            ],
+            "value": {
+                "kind": "int",
+                "value": 9
+            },
+            "message": "Attribute [rating_value] failed validation: The rating_value field must not be greater than 5.",
+            "messages": [
+                "rating_value: The rating_value field must not be greater than 5."
+            ]
+        },
+        {
+            "type": "integer",
+            "rules": [
+                "min:1",
+                "max:5"
+            ],
+            "value": {
+                "kind": "int",
+                "value": 0
+            },
+            "message": "Attribute [rating_value] failed validation: The rating_value field must be at least 1.",
+            "messages": [
+                "rating_value: The rating_value field must be at least 1."
+            ]
+        },
+        {
+            "type": "integer",
+            "rules": [
+                "min:1",
+                "max:5"
+            ],
+            "value": {
+                "kind": "int",
+                "value": 3
+            },
+            "valid": true
+        },
+        {
+            "type": "float",
+            "rules": [],
+            "value": {
+                "kind": "string",
+                "value": "x"
+            },
+            "message": "Attribute [rating_value] failed validation: The rating_value field must be a number.",
+            "messages": [
+                "rating_value: The rating_value field must be a number."
+            ]
+        },
+        {
+            "type": "float",
+            "rules": [
+                "between:0,1"
+            ],
+            "value": {
+                "kind": "float",
+                "value": 1.5
+            },
+            "message": "Attribute [rating_value] failed validation: The rating_value field must be between 0 and 1.",
+            "messages": [
+                "rating_value: The rating_value field must be between 0 and 1."
+            ]
+        },
+        {
+            "type": "boolean",
+            "rules": [],
+            "value": {
+                "kind": "string",
+                "value": "yes"
+            },
+            "message": "Attribute [rating_value] failed validation: The rating_value field must be true or false.",
+            "messages": [
+                "rating_value: The rating_value field must be true or false."
+            ]
+        },
+        {
+            "type": "boolean",
+            "rules": [],
+            "value": {
+                "kind": "string",
+                "value": "1"
+            },
+            "valid": true
+        },
+        {
+            "type": "boolean",
+            "rules": [],
+            "value": {
+                "kind": "int",
+                "value": 2
+            },
+            "message": "Attribute [rating_value] failed validation: The rating_value field must be true or false.",
+            "messages": [
+                "rating_value: The rating_value field must be true or false."
+            ]
+        },
+        {
+            "type": "string",
+            "rules": [],
+            "value": {
+                "kind": "int",
+                "value": 5
+            },
+            "message": "Attribute [rating_value] failed validation: The rating_value field must be a string.",
+            "messages": [
+                "rating_value: The rating_value field must be a string."
+            ]
+        },
+        {
+            "type": "string",
+            "rules": [
+                "max:3"
+            ],
+            "value": {
+                "kind": "string",
+                "value": "abcd"
+            },
+            "message": "Attribute [rating_value] failed validation: The rating_value field must not be greater than 3 characters.",
+            "messages": [
+                "rating_value: The rating_value field must not be greater than 3 characters."
+            ]
+        },
+        {
+            "type": "string",
+            "rules": [
+                "min:3"
+            ],
+            "value": {
+                "kind": "string",
+                "value": "ab"
+            },
+            "message": "Attribute [rating_value] failed validation: The rating_value field must be at least 3 characters.",
+            "messages": [
+                "rating_value: The rating_value field must be at least 3 characters."
+            ]
+        },
+        {
+            "type": "string",
+            "rules": [
+                "in:red,green"
+            ],
+            "value": {
+                "kind": "string",
+                "value": "blue"
+            },
+            "message": "Attribute [rating_value] failed validation: The selected rating_value is invalid.",
+            "messages": [
+                "rating_value: The selected rating_value is invalid."
+            ]
+        },
+        {
+            "type": "string",
+            "rules": [
+                "email"
+            ],
+            "value": {
+                "kind": "string",
+                "value": "nope"
+            },
+            "message": "Attribute [rating_value] failed validation: The rating_value field must be a valid email address.",
+            "messages": [
+                "rating_value: The rating_value field must be a valid email address."
+            ]
+        },
+        {
+            "type": "array",
+            "rules": [],
+            "value": {
+                "kind": "string",
+                "value": "x"
+            },
+            "message": "Attribute [rating_value] failed validation: The rating_value field must be an array.",
+            "messages": [
+                "rating_value: The rating_value field must be an array."
+            ]
+        },
+        {
+            "type": "array",
+            "rules": [
+                "max:2"
+            ],
+            "value": {
+                "kind": "array",
+                "value": [
+                    1,
+                    2,
+                    3
+                ]
+            },
+            "message": "Attribute [rating_value] failed validation: The rating_value field must not have more than 2 items.",
+            "messages": [
+                "rating_value: The rating_value field must not have more than 2 items."
+            ]
+        },
+        {
+            "type": "datetime",
+            "rules": [],
+            "value": {
+                "kind": "string",
+                "value": "not a date"
+            },
+            "message": "Attribute [rating_value] failed validation: The rating_value field must be a valid date.",
+            "messages": [
+                "rating_value: The rating_value field must be a valid date."
+            ]
+        },
+        {
+            "type": "datetime",
+            "rules": [],
+            "value": {
+                "kind": "string",
+                "value": "2026-03-04"
+            },
+            "valid": true
+        }
+    ],
+    "set": {
+        "definitions": [
+            {
+                "name": "type",
+                "type": "string",
+                "rules": [
+                    "in:physical,digital"
+                ]
+            },
+            {
+                "name": "weight",
+                "type": "float",
+                "rules": [
+                    "required_if:type,physical"
+                ]
+            },
+            {
+                "name": "min_price",
+                "type": "integer",
+                "rules": []
+            },
+            {
+                "name": "price",
+                "type": "integer",
+                "rules": [
+                    "gte:min_price"
+                ]
+            },
+            {
+                "name": "tags",
+                "type": "array",
+                "rules": [
+                    "max:2"
+                ]
+            }
+        ],
+        "cases": [
+            {
+                "values": {
+                    "type": {
+                        "kind": "string",
+                        "value": "physical"
+                    },
+                    "price": {
+                        "kind": "int",
+                        "value": 10
+                    },
+                    "min_price": {
+                        "kind": "int",
+                        "value": 5
+                    }
+                },
+                "message": "Attribute [weight] failed validation: The weight field is required when type is physical.",
+                "attribute": "weight",
+                "messages": [
+                    "weight: The weight field is required when type is physical."
+                ]
+            },
+            {
+                "values": {
+                    "type": {
+                        "kind": "string",
+                        "value": "physical"
+                    },
+                    "weight": {
+                        "kind": "float",
+                        "value": 1.5
+                    },
+                    "price": {
+                        "kind": "int",
+                        "value": 3
+                    },
+                    "min_price": {
+                        "kind": "int",
+                        "value": 5
+                    }
+                },
+                "message": "Attribute [price] failed validation: The price field must be greater than or equal to 5.",
+                "attribute": "price",
+                "messages": [
+                    "price: The price field must be greater than or equal to 5."
+                ]
+            },
+            {
+                "values": {
+                    "type": {
+                        "kind": "string",
+                        "value": "digital"
+                    },
+                    "price": {
+                        "kind": "string",
+                        "value": "abc"
+                    },
+                    "tags": {
+                        "kind": "array",
+                        "value": [
+                            1,
+                            2,
+                            3
+                        ]
+                    }
+                },
+                "message": "Attribute [price] failed validation: The price field must be an integer.",
+                "attribute": "price",
+                "messages": [
+                    "price: The price field must be an integer.",
+                    "price: The price field must be greater than or equal to min_price.",
+                    "tags: The tags field must not have more than 2 items."
+                ]
+            },
+            {
+                "values": {
+                    "type": {
+                        "kind": "string",
+                        "value": "other"
+                    },
+                    "weight": {
+                        "kind": "null",
+                        "value": null
+                    }
+                },
+                "message": "Attribute [type] failed validation: The selected type is invalid.",
+                "attribute": "type",
+                "messages": [
+                    "type: The selected type is invalid."
+                ]
+            },
+            {
+                "values": {
+                    "type": {
+                        "kind": "string",
+                        "value": "digital"
+                    },
+                    "free_form": {
+                        "kind": "string",
+                        "value": "anything"
+                    }
+                },
+                "valid": true
+            }
+        ]
+    }
+}

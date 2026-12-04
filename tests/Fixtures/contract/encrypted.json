@@ -1,0 +1,65 @@
+{
+    "app_key": "base64:AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8=",
+    "cases": [
+        {
+            "type": "string",
+            "plain": "sk_live_secret",
+            "ciphertext": "eyJpdiI6ImlNWExYejc0WDdPTG5abHMyN2xucmc9PSIsInZhbHVlIjoiRVl2endXL3k3QkVDTnFyVkc4N0VsUT09IiwibWFjIjoiZmQ4NjY5MzFmMThkMTQ3MzhkNmFiZjY3MzI5NzM0ZDVjNTVhYjBjMDUzNzhhZWYxMjNhNmVkYzRhZWUzNzM4OSIsInRhZyI6IiJ9",
+            "read": {
+                "kind": "string",
+                "value": "sk_live_secret"
+            }
+        },
+        {
+            "type": "integer",
+            "plain": "42",
+            "ciphertext": "eyJpdiI6IlZwZFU0VU0xSjFLbWhiMlNZa2VDd3c9PSIsInZhbHVlIjoiVkNyb2VpT0hYbzNXVHVhS05Ec01LZz09IiwibWFjIjoiMzJjZmFmNzFlMmM1YjJiZGQ1YTg0NzcxMDc1Y2EyNzg1NWQ2NzY3NGEyMTVkZjQ4ZTY5NWZjMzM2ODNkMmQzYyIsInRhZyI6IiJ9",
+            "read": {
+                "kind": "int",
+                "value": 42
+            }
+        },
+        {
+            "type": "float",
+            "plain": "2.5",
+            "ciphertext": "eyJpdiI6IjVPQ1ZQSmVxcUJRWVhKYW0xZG1PV3c9PSIsInZhbHVlIjoiMGxMdmdlMWRDaEtmUW55V1U3dXFCQT09IiwibWFjIjoiZTZhOTExNGNjYmNjNTc0NGVkOWFjYTE4M2M4NjYxMzcxZjM0YjEyZDdkMmFmNzZlYmU4MDRhOGJhNWYwNDBiYSIsInRhZyI6IiJ9",
+            "read": {
+                "kind": "float",
+                "value": 2.5
+            }
+        },
+        {
+            "type": "boolean",
+            "plain": "1",
+            "ciphertext": "eyJpdiI6IjdvSEhGeVVSWGdJWTN1MndQT0J4T0E9PSIsInZhbHVlIjoiYnJ0RmRIVTYxcnpmMllJSGlLSFFJUT09IiwibWFjIjoiMmI1ZjdlYmMyNzAzZjYyMGZiMGNmYTk5YzEzZDI4MmNjNzcwMTNhNjJkNDRlM2Y2Yjg2OWIzODc4OWI4YzlmZCIsInRhZyI6IiJ9",
+            "read": {
+                "kind": "bool",
+                "value": true
+            }
+        },
+        {
+            "type": "array",
+            "plain": "{\"a\":1,\"b\":[\"x\",\"y\"]}",
+            "ciphertext": "eyJpdiI6InVvZWV4aUNHaCtvMXl3bEFwOHArTUE9PSIsInZhbHVlIjoiUkRJYm1zUUlJQXljdlhVUUlFandNNThYdnliSlNCZGNlNVBVbmFkejBXZz0iLCJtYWMiOiIwZTU5NTRmYmFmNWE3MTNjM2ZlNTlhMjZlYjI4NDM3ZmQ0YmRhMTE4OTUzNTA0YmY4YjU4MTI1YjliZDkyYTFmIiwidGFnIjoiIn0=",
+            "read": {
+                "kind": "array",
+                "value": {
+                    "a": 1,
+                    "b": [
+                        "x",
+                        "y"
+                    ]
+                }
+            }
+        },
+        {
+            "type": "datetime",
+            "plain": "2026-03-04T05:06:07+00:00",
+            "ciphertext": "eyJpdiI6Im1Ga3gza3dtNkFZVXYyYmVnbkNBSFE9PSIsInZhbHVlIjoickg2akJqRUZOZXMyZHRHUzIvbytuemh4MW80YjFzVG5leW04MHB3ZEZsQT0iLCJtYWMiOiI1ZWM1NTEwYzk2ZTI0ZDYyZTY0ZjVkMzk1YmMxMTA1NjQxMjI1YWI4YWFlZTZkZDAyMDk1OTE2NTU0YjU0YTBkIiwidGFnIjoiIn0=",
+            "read": {
+                "kind": "datetime",
+                "value": "2026-03-04T05:06:07+00:00"
+            }
+        }
+    ]
+}
