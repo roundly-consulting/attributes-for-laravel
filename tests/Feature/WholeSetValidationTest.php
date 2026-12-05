@@ -389,3 +389,29 @@ it('records nothing through the fake when the set fails', function (): void {
 
     $fake->assertNothingSet();
 });
+
+it('never quotes an encrypted attribute in a whole-set failure', function (): void {
+    Attributes::define(new AttributeDefinitionData('floor', AttributeType::Integer, encrypted: true));
+    Attributes::define(new AttributeDefinitionData('price', AttributeType::Integer, ['gte:floor']));
+    $product = Product::query()->create();
+
+    $exception = attributesSetFailure(fn () => Attributes::for($product)->setValidated(['floor' => 4242, 'price' => 10]));
+
+    expect($exception->getMessage())->toBe('Attribute [price] failed validation: The price field must be greater than or equal to [encrypted].')
+        ->and(implode("\n", $exception->messages()))->not->toContain('4242')
+        ->and(implode("\n", $exception->errorBag()?->all() ?? []))->not->toContain('4242');
+});
+
+it('redacts a short encrypted value as a whole word only', function (): void {
+    Attributes::define(new AttributeDefinitionData('floor', AttributeType::Integer, encrypted: true));
+    Attributes::define(new AttributeDefinitionData('price', AttributeType::Integer, ['gte:floor', 'max:24']));
+    $product = Product::query()->create();
+
+    $exception = attributesSetFailure(fn () => Attributes::for($product)->setValidated(['floor' => 4, 'price' => 3, 'max_price' => 30, 'min_price' => 1]));
+
+    expect($exception->messages())->toBe(['price: The price field must be greater than or equal to [encrypted].']);
+
+    $exception = attributesSetFailure(fn () => Attributes::for($product)->setValidated(['floor' => 4, 'price' => 30, 'max_price' => 30, 'min_price' => 1]));
+
+    expect($exception->messages())->toBe(['price: The price field must not be greater than 24.']);
+});

@@ -7,6 +7,7 @@ namespace RoundlyConsulting\Attributes\Registry;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\Validator;
+use Illuminate\Support\MessageBag;
 use RoundlyConsulting\Attributes\DataTransferObjects\AttributeDefinitionData;
 use RoundlyConsulting\Attributes\Enums\UniqueScope;
 use RoundlyConsulting\Attributes\Exceptions\DuplicateAttributeValueException;
@@ -207,8 +208,57 @@ final class AttributeRegistry
         $validator = Validator::make($values, $rules, [], $names);
 
         if ($validator->fails()) {
-            throw InvalidAttributeValueException::failedSetValidation($validator->errors());
+            throw InvalidAttributeValueException::failedSetValidation(
+                $this->redactEncrypted($validator->errors(), $owner, $values),
+            );
         }
+    }
+
+    /**
+     * The error bag with every encrypted value of the set replaced by `[encrypted]`:
+     * a comparison rule (`gte:floor`) quotes the other attribute's value, and an
+     * encrypted one must never reach a message, a log or a response.
+     *
+     * @param  array<string, mixed>  $values
+     */
+    private function redactEncrypted(MessageBag $errors, Model $owner, array $values): MessageBag
+    {
+        $secrets = [];
+
+        foreach ($this->definitionsFor($owner) as $name => $definition) {
+            if (! $definition->encrypted || ! array_key_exists($name, $values) || $values[$name] === null) {
+                continue;
+            }
+
+            try {
+                $secrets[] = $definition->type->toStorage($values[$name]);
+            } catch (InvalidAttributeValueException) {
+                // A value the type refuses is never stored, but may still be quoted.
+            }
+
+            if (is_scalar($values[$name])) {
+                $secrets[] = (string) $values[$name];
+            }
+        }
+
+        $secrets = array_values(array_unique(array_filter($secrets, static fn (string $secret): bool => $secret !== '')));
+
+        if ($secrets === []) {
+            return $errors;
+        }
+
+        usort($secrets, static fn (string $a, string $b): int => strlen($b) <=> strlen($a));
+        $pattern = '/(?<![\\p{L}\\p{N}])(?:'.implode('|', array_map(static fn (string $secret): string => preg_quote($secret, '/'), $secrets)).')(?![\\p{L}\\p{N}])/u';
+
+        $redacted = new MessageBag;
+
+        foreach ($errors->messages() as $key => $messages) {
+            foreach ($messages as $message) {
+                $redacted->add($key, (string) preg_replace($pattern, '[encrypted]', $message));
+            }
+        }
+
+        return $redacted;
     }
 
     /**

@@ -4,6 +4,15 @@ All notable changes to `attributes-for-laravel` are documented in this file. The
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Fixed
+
+- A whole-set validation failure no longer quotes an encrypted attribute's plain value: a
+  comparison rule such as `gte:floor` puts the other attribute's value into its message, so an
+  encrypted `floor` leaked into the exception message, `messages()` and the error bag. Every
+  whole-word occurrence of an encrypted value of the set now reads `[encrypted]`.
+
 ## 2.2.0 - 2026-11-11
 
 ### Added
