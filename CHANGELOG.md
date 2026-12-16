@@ -12,6 +12,9 @@ All notable changes to `attributes-for-laravel` are documented in this file. The
   comparison rule such as `gte:floor` puts the other attribute's value into its message, so an
   encrypted `floor` leaked into the exception message, `messages()` and the error bag. Every
   whole-word occurrence of an encrypted value of the set now reads `[encrypted]`.
+- `attributes:list` prints an encrypted value as `[encrypted]` instead of decrypting it to the console, so a
+  secret no longer lands in a terminal's scrollback or a log capturing the command (a null one stays empty).
+  Same as the Rust twin.
 
 ## 2.2.0 - 2026-11-11
 

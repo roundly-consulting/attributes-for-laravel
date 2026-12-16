@@ -42,7 +42,7 @@ final class ListAttributesCommand extends Command
             $attributes->map(static fn (Attribute $attribute): array => [
                 $attribute->name,
                 $attribute->type()->value,
-                self::stringifyValue($attribute->value),
+                self::valueCell($attribute),
                 $attribute->meta?->isNotEmpty() ? (string) json_encode($attribute->meta->all()) : '',
             ])->all(),
         );
@@ -55,6 +55,19 @@ final class ListAttributesCommand extends Command
         $value = $this->argument($key);
 
         return is_scalar($value) ? (string) $value : '';
+    }
+
+    /**
+     * The value as the list shows it. An encrypted one is never printed: it would land in the
+     * terminal's scrollback and any log capturing the command (owner Q7, as the Rust twin).
+     */
+    private static function valueCell(Attribute $attribute): string
+    {
+        if ($attribute->is_encrypted && $attribute->getRawOriginal('value') !== null) {
+            return '[encrypted]';
+        }
+
+        return self::stringifyValue($attribute->value);
     }
 
     private static function stringifyValue(mixed $value): string
